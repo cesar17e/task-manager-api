@@ -11,6 +11,8 @@ This project is a Java Spring Boot REST API for managing personal tasks. It supp
 - Java 17
 - Maven Wrapper (included in the project)
 
+  This project was built and tested with Java 17. Please run it with Java 17, as the test suite may not run correctly with newer Java versions such as Java 23.
+
 ### Clone the Repository
 
 ```bash
@@ -117,6 +119,7 @@ If no API key is provided, the endpoint still returns a safe fallback response.
 ---
 
 ## Testing
+Make sure Java 17 is active before running the tests.
 
 Run the test suite with:
 
