@@ -32,8 +32,8 @@ public class AiTaskService {
     @Value("${openai.model:gpt-4.1-mini}")
     private String model;
 
-    public AiTaskService(ObjectMapper objectMapper) {
-        this.restTemplate = new RestTemplate();
+    public AiTaskService(RestTemplate restTemplate, ObjectMapper objectMapper) {
+        this.restTemplate = restTemplate;
         this.objectMapper = objectMapper;
     }
 
